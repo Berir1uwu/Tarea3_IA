@@ -1,0 +1,48 @@
+=== ENFRENTAMIENTO: J1=1 vs J2=1 ===
+Resultado: Gano Jugador 1 (X)
+---------------------------------------
+=== ENFRENTAMIENTO: J1=1 vs J2=2 ===
+Resultado: Gano Jugador 2 (O)
+---------------------------------------
+=== ENFRENTAMIENTO: J1=1 vs J2=3 ===
+Resultado: Gano Jugador 2 (O)
+---------------------------------------
+=== ENFRENTAMIENTO: J1=1 vs J2=4 ===
+Resultado: Gano Jugador 2 (O)
+---------------------------------------
+=== ENFRENTAMIENTO: J1=2 vs J2=1 ===
+Resultado: Gano Jugador 1 (X)
+---------------------------------------
+=== ENFRENTAMIENTO: J1=2 vs J2=2 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=2 vs J2=3 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=2 vs J2=4 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=3 vs J2=1 ===
+Resultado: Gano Jugador 1 (X)
+---------------------------------------
+=== ENFRENTAMIENTO: J1=3 vs J2=2 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=3 vs J2=3 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=3 vs J2=4 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=4 vs J2=1 ===
+Resultado: Gano Jugador 1 (X)
+---------------------------------------
+=== ENFRENTAMIENTO: J1=4 vs J2=2 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=4 vs J2=3 ===
+Resultado: Empate
+---------------------------------------
+=== ENFRENTAMIENTO: J1=4 vs J2=4 ===
+Resultado: Empate
+---------------------------------------
